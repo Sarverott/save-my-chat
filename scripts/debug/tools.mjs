@@ -91,9 +91,13 @@ export const TOOLS = [
 				count: { type: "string", description: "a selector counted before and after" },
 				hold: {
 					type: "boolean",
-					description: "during the wait, put the view back where the move left it (from the box's end) when the webapp pulls it away; says how often",
+					description:
+						"during the wait, put the view back where the move left it (from the box's end) when the webapp pulls it away; says how often",
 				},
-				look: { type: "string", description: "a selector whose elements are read at the end, as query gives them, the view still held" },
+				look: {
+					type: "string",
+					description: "a selector whose elements are read at the end, as query gives them, the view still held",
+				},
 				limit: { type: "number", description: "how many elements look gives (default 40)" },
 			},
 			["tabId"],
